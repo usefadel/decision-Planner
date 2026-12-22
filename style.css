@@ -1,0 +1,279 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9e6dc;
+    color: #292a24;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 9%;
+    border-bottom: 1px solid #c9c6bb;
+}
+
+nav h1 {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+nav a {
+    color: #55564d;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #292a24;
+    text-decoration: underline;
+}
+
+/* MAIN */
+
+main {
+    max-width: 650px;
+    width: 85%;
+    margin: 65px auto;
+}
+
+/* INTRO */
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    letter-spacing: -2px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #77766b;
+    font-size: 14px;
+}
+
+/* FORM */
+
+.form-card {
+    margin-bottom: 65px;
+}
+
+#decisionForm {
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: #77766b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-bottom: 1px solid #aaa99d;
+    background: transparent;
+    outline: none;
+    color: #292a24;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    border-radius: 0;
+}
+
+.input-group input:focus {
+    border-bottom: 1px solid #292a24;
+}
+
+.input-group input::placeholder {
+    color: #aaa99d;
+}
+
+/* TIME */
+
+.hour-container {
+    display: flex;
+    gap: 12px;
+}
+
+.hour-container input {
+    flex: 1;
+    min-width: 0;
+}
+
+.time-btn {
+    padding: 0 17px;
+    border: 1px solid #aaa99d;
+    background: transparent;
+    color: #292a24;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.time-btn.active {
+    background: #292a24;
+    color: #e9e6dc;
+    border-color: #292a24;
+}
+
+/* ADD BUTTON */
+
+.add-btn {
+    padding: 15px;
+    background: #292a24;
+    color: #e9e6dc;
+    border: 1px solid #292a24;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-btn:hover {
+    background: transparent;
+    color: #292a24;
+}
+
+/* DECISIONS LIST */
+
+.table-card {
+    border-top: 1px solid #c9c6bb;
+    padding-top: 30px;
+}
+
+.table-card .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 20px;
+}
+
+.table-card .section-heading h2 {
+    font-size: 24px;
+    letter-spacing: -1px;
+}
+
+.table-card .section-heading p {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+}
+
+/* TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    padding: 13px 8px;
+    color: #88877b;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+    border-bottom: 1px solid #c9c6bb;
+}
+
+td {
+    padding: 19px 8px;
+    font-size: 13px;
+    border-bottom: 1px solid #d3d0c5;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* DELETE */
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #8d6256;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    max-width: 650px;
+    width: 85%;
+    margin: 0 auto;
+    padding: 20px 0;
+    border-top: 1px solid #c9c6bb;
+    color: #88877b;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    nav {
+        padding: 20px 7%;
+    }
+
+    main {
+        width: 86%;
+        margin: 45px auto;
+    }
+
+    .section-heading h2 {
+        font-size: 31px;
+    }
+
+    .table-card .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    td {
+        padding: 15px 8px;
+    }
+}

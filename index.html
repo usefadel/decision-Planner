@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decision Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>decision<span>.</span></h1>
+        <a href="https://github.com/usefadel" target="_blank">GitHub ↗</a>
+    </nav>
+
+    <main>
+        <section class="form-card">
+            <div class="section-heading">
+                <h2>Create a decision</h2>
+                <p>Add a task and decide who's responsible.</p>
+            </div>
+
+            <form id="decisionForm">
+
+                <div class="input-group">
+                    <label for="decisionInput">Decision</label>
+                    <input type="text" id="decisionInput"
+                        placeholder="e.g. Washing dishes" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="nameInput">Who will make this?</label>
+                    <input type="text" id="nameInput"
+                        placeholder="e.g. Charlie" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="dateInput">Date</label>
+                    <input type="date" id="dateInput" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="hourInput">Hour</label>
+                    <div class="hour-container">
+                        <input type="number" id="hourInput"
+                            placeholder="12" min="1" max="12" required>
+
+                        <button type="button" class="time-btn active"
+                            id="AMButton">AM</button>
+
+                        <button type="button" class="time-btn"
+                            id="PMButton">PM</button>
+                    </div>
+                </div>
+
+                <button type="submit" class="add-btn">
+                    + Add decision
+                </button>
+
+            </form>
+        </section>
+
+        <section class="table-card">
+            <div class="section-heading">
+                <h2>Your decisions</h2>
+                <p>All your scheduled decisions in one place.</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Decision</th>
+                            <th>Name</th>
+                            <th>Date</th>
+                            <th>Hour</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="decisionList">
+                        <tr>
+                            
+                        </tr>
+
+                        <tr>
+                            
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Made with care · Decision Planner
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
